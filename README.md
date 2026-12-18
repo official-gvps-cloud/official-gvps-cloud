@@ -1,4 +1,11 @@
-# 👋 Hi, We are @official-gvps-cloud
+# 👋 Hi, My name is Storm Moran.
+
+Im the owner and operator of GVPS.Cloud I'm a solo canadian full stack developer who is also bootstrap funded meaning everything i provide is normally out of my own pocket.
+With that said 
+
+We are @official-gvps-cloud
+
+https://x.com/gvpscloud
 
 ![Profile Views](https://komarev.com/ghpvc/?username=official-gvps-cloud&color=blue)
 
